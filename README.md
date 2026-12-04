@@ -37,7 +37,7 @@ This portfolio is self-hosted on **Rocky Linux 10.2** using an automated, **zero
                                                                                          [ End User / Browser ]
 ```
 
-### Infrastructure & Reliability Highlights
+### Infrastructure & Reliability Highlights!
 
 * **Zero-Downtime Fail-Fast Pipeline:** Jenkins builds a standalone Next.js container image via `Containerfile`. If `npm run build` fails, the pipeline aborts immediately while keeping the active production container untouched.
 * **Rootless Container Security:** Runs unprivileged via **Rootless Podman** bound strictly to `127.0.0.1:3001` with `loginctl enable-linger` configured for persistent service recovery across host reboots.
